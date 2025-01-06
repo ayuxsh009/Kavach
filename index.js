@@ -1,7 +1,9 @@
 const express = require("express");
 const path = require("path");
 const dotenv = require("dotenv");
-dotenv.config()
+
+// Load environment variables
+dotenv.config();
 // file system ( sync or async)
 const fs = require('fs');
 const app = express();
