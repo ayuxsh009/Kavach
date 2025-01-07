@@ -4,7 +4,8 @@ const dotenv = require("dotenv");
 
 // Load environment variables
 dotenv.config();
-// file system ( sync or async)
+
+// file system module
 const fs = require('fs');
 const app = express();
 const mongoose = require('mongoose');
