@@ -11,8 +11,8 @@ const app = express();
 const mongoose = require('mongoose');
 const bodyParser = require('body-parser');
 
-// used for authentication purpose
-const cookieParser = require('cookie-parser')
+// Authentication middleware
+const cookieParser = require('cookie-parser');
 const session = require('express-session');
 
 // file upload things ( multiple )
