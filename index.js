@@ -15,9 +15,8 @@ const bodyParser = require('body-parser');
 const cookieParser = require('cookie-parser');
 const session = require('express-session');
 
-// file upload things ( multiple )
+// File upload handling
 const fileUpload = require('express-fileupload');
-// with fileUpload for safety
 const multer = require('multer');
 const mkdirp = require('mkdirp');
 const busboy = require('connect-busboy');
