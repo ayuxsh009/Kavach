@@ -1,16 +1,20 @@
 const mongoose = require('mongoose');
 
+// User schema for storing user profile data
 const usersSchema = mongoose.Schema({
-    name:{
-        type: String
+    name: {
+        type: String,
+        required: true
     },
-    email:{
-        type: String
+    email: {
+        type: String,
+        required: true
     },
-    password:{
-        type: String
+    password: {
+        type: String,
+        required: true
     },
-    phone:{
+    phone: {
         type: String
     },
     contactList:[{
