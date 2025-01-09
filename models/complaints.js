@@ -1,36 +1,37 @@
 const mongoose = require('mongoose');
 
+// Complaint schema for tracking user complaints
 const complaintsSchema = mongoose.Schema({
-    authorId:{
+    authorId: {
         type: mongoose.Schema.Types.ObjectId,
         ref: 'users'
-    }
-    ,authorName:{
+    },
+    authorName: {
         type: String
     },
-    authorEmail:{
+    authorEmail: {
         type: String
     },
-    authorPhone:{
+    authorPhone: {
         type: String
     },
-    accused:[{
+    accused: [{
         type: String
     }],
-    files:[{
+    files: [{
         type: String,
         default: ""
     }],
-    date:{
+    date: {
         type: Date
     },
-    department:{
+    department: {
         type: String
     },
-    description:{
+    description: {
         type: String
     },
-    status:{
+    status: {
         type: String,
         default: 'pending'
     }
