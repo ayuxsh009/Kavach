@@ -25,11 +25,14 @@ const nodemailer = require('nodemailer');
 const users = require('./models/users');
 const complaints = require('./models/complaints');
 const port = process.env.PORT || 3000;
+
+// View engine setup
 app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, '/views'));
 app.use(express.static(path.join(__dirname, '/public')));
-const uri = process.env.MONGO_URI
-// mongoose connection
+
+// MongoDB connection
+const uri = process.env.MONGO_URI;
 mongoose
   .connect(uri, {
     useNewUrlParser: true
