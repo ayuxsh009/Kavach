@@ -17,23 +17,23 @@ const usersSchema = mongoose.Schema({
     phone: {
         type: String
     },
-    contactList:[{
-        type: String 
+    contactList: [{
+        type: String
     }],
     department: {
         type: String
     },
-    displayPic:{
+    displayPic: {
         type: String,
         default: ""
     },
-    coverPic:{
+    coverPic: {
         type: String,
         default: ""
     },
-    bio:{
+    bio: {
         type: String,
-        default: 'bio'
+        default: ''
     }
 });
 
