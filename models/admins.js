@@ -1,33 +1,36 @@
 const mongoose = require('mongoose');
-const users = require('./users');
-const complaints = require('./complaints');
+
+// Admin schema for platform administrators
 const adminsSchema = mongoose.Schema({
-    name:{
+    name: {
+        type: String,
+        required: true
+    },
+    email: {
+        type: String,
+        required: true
+    },
+    password: {
+        type: String,
+        required: true
+    },
+    phone: {
         type: String
     },
-    email:{
+    department: {
         type: String
     },
-    password:{
-        type: String
-    },
-    phone:{
-        type: String
-    },
-    department:{
-        type: String
-    },
-    displayPic:{
+    displayPic: {
         type: String,
         default: ""
     },
-    coverPic:{
+    coverPic: {
         type: String,
         default: ""
     },
-    bio:{
+    bio: {
         type: String,
-        default: 'bio'
+        default: ''
     }
 });
 
