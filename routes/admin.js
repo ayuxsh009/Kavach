@@ -1,16 +1,17 @@
 const express = require("express");
-const router= express.Router();
+const router = express.Router();
 const path = require("path");
 const fs = require('fs');
 const mongoose = require('mongoose');
 const bodyParser = require('body-parser');
-const cookieParser = require('cookie-parser')
+const cookieParser = require('cookie-parser');
 const session = require('express-session');
-var busboy = require('connect-busboy');
+const busboy = require('connect-busboy');
 const fileUpload = require('express-fileupload');
 const multer = require('multer');
 const mkdirp = require('mkdirp');
 
+// Models
 const admins = require('../models/admins');
 const users = require('../models/users');
 const complaints = require('../models/complaints');
