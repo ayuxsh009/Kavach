@@ -1,7 +1,7 @@
 {
-  "name": "women",
+  "name": "kavach",
   "version": "1.0.0",
-  "description": "This is a complaint website for the security for the women",
+  "description": "Women safety complaint portal with emergency alerts and live location sharing",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
