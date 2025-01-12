@@ -1,7 +1,10 @@
-Kavach - Women Safety Web Application
-Kavach is a web application designed to enhance the safety and security of women. The application offers features such as real-time emergency alerts with live location sharing, complaint filing, and administrative monitoring to ensure timely response and action in critical situations. Kavach aims to provide a reliable, supportive platform for women to feel safe and report incidents of harassment, abuse, and more.
+# Kavach - Women Safety Web Application
 
-Features
+Kavach is a web application designed to enhance the safety and security of women. The application offers features such as real-time emergency alerts with live location sharing, complaint filing, and administrative monitoring to ensure timely response and action in critical situations. 
+
+Kavach aims to provide a reliable, supportive platform for women to feel safe and report incidents of harassment, abuse, and more.
+
+## Features
 1. Emergency Alert with Live Location Sharing
 Instantly send emergency alerts to trusted contacts.
 Share real-time live location to ensure fast assistance.
