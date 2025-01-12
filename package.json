@@ -9,8 +9,11 @@
     "dev": "nodemon index.js"
   },
   "keywords": [
-    "Women",
-    "Security"
+    "women-safety",
+    "complaint-portal",
+    "emergency-alerts",
+    "nodejs",
+    "express"
   ],
   "author": "Ayush Raj",
   "license": "ISC",
