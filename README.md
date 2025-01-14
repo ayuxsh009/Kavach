@@ -16,10 +16,10 @@ Kavach aims to provide a reliable, supportive platform for women to feel safe an
 - Track the status of complaints and receive updates.
 ![image](https://github.com/user-attachments/assets/3c350ae1-c42a-4d49-b7ec-ad1b0a306bb7)
 
-4. Admin Section
-Admins can manage users, monitor complaints, and oversee emergency alerts.
-Allows escalations to relevant authorities when necessary.
-Provides analytics and reports for monitoring platform activity.
+### 3. Admin Section
+- Admins can manage users, monitor complaints, and oversee emergency alerts.
+- Allows escalations to relevant authorities when necessary.
+- Provides analytics and reports for monitoring platform activity.
 ![Screenshot 2025-01-10 221239](https://github.com/user-attachments/assets/bb7447a0-64bc-4888-bace-b4a17bec6350)
 
 5. User Section
