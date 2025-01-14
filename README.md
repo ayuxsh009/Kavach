@@ -37,58 +37,54 @@ Kavach aims to provide a reliable, supportive platform for women to feel safe an
 ![Screenshot 2025-01-10 221146](https://github.com/user-attachments/assets/dc89613d-08e8-46b1-84f3-6bc23e27b9e4)
 ![Screenshot 2025-01-10 221205](https://github.com/user-attachments/assets/78b0dafd-1cab-4614-a6f5-5c6998749c8b)
 
+## Installation
 
-Installation
 To set up and run this project locally, follow these steps:
 
-1. Clone the repository:
-bash
-Copy code
+### 1. Clone the repository
+
+```bash
 git clone https://github.com/ayuxsh009/kavach.git
 cd kavach
-2. Install dependencies:
-For the backend:
+```
 
-bash
-Copy code
-cd backend
+### 2. Install dependencies
+
+```bash
 npm install
-For the frontend:
+```
 
-bash
-Copy code
-cd frontend
-npm install
-3. Set up environment variables:
-Create a .env file in the backend directory with the following keys:
+### 3. Set up environment variables
 
-makefile
-Copy code
-DB_URI=your-database-uri
-GOOGLE_MAPS_API_KEY=your-google-maps-api-key
-4. Start the application:
-For backend:
+Create a `.env` file in the root directory:
 
-bash
-Copy code
-cd backend
-npm start
-For frontend:
+```
+PORT=3000
+MONGO_URI=your-mongodb-connection-string
+```
 
-bash
-Copy code
-cd frontend
-npm start
-The application should now be running on http://localhost:3000 .
+### 4. Start the application
 
-Contributing
+```bash
+npm run dev
+```
+
+The application should now be running on http://localhost:3000
+
+## Contributing
+
 We welcome contributions to make Kavach more effective and useful. If you have ideas for new features, bug fixes, or improvements, please fork this repository and submit a pull request.
 
-Contact
+## Contact
+
 For any questions or inquiries, feel free to open an issue or contact the repository owner.
 
-Acknowledgments:
-Google Maps API for live location tracking.
-JWT (JSON Web Tokens) for secure authentication.
-MongoDB for the database.
+## Acknowledgments
+
+- Google Maps API for live location tracking
+- MongoDB for the database
+- Express.js for the backend framework
+
+---
+
 Kavach is a step towards creating a safer world for women by empowering them with tools to protect themselves and seek help in times of danger.
