@@ -22,16 +22,18 @@ Kavach aims to provide a reliable, supportive platform for women to feel safe an
 - Provides analytics and reports for monitoring platform activity.
 ![Screenshot 2025-01-10 221239](https://github.com/user-attachments/assets/bb7447a0-64bc-4888-bace-b4a17bec6350)
 
-5. User Section
-Users can manage profiles, send emergency alerts, and file complaints.
-Simple, intuitive user interface with easy access to key features.
-Notifications to keep users informed about the status of their complaints and alerts.
-Tech Stack
-Frontend: HTML, CSS, JavaScript (React.js)
-Backend: Node.js, Express.js
-Database: MongoDB
-Real-time Location Sharing: Google Maps API, WebSockets
-Hosting: Heroku / AWS / Google Cloud
+### 4. User Section
+- Users can manage profiles, send emergency alerts, and file complaints.
+- Simple, intuitive user interface with easy access to key features.
+- Notifications to keep users informed about the status of their complaints and alerts.
+
+## Tech Stack
+
+- **Frontend:** HTML, CSS, JavaScript, EJS Templates
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **Real-time Location:** Google Maps API
+- **Hosting:** Heroku / AWS / Google Cloud
 ![Screenshot 2025-01-10 221146](https://github.com/user-attachments/assets/dc89613d-08e8-46b1-84f3-6bc23e27b9e4)
 ![Screenshot 2025-01-10 221205](https://github.com/user-attachments/assets/78b0dafd-1cab-4614-a6f5-5c6998749c8b)
 
