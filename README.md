@@ -5,13 +5,15 @@ Kavach is a web application designed to enhance the safety and security of women
 Kavach aims to provide a reliable, supportive platform for women to feel safe and report incidents of harassment, abuse, and more.
 
 ## Features
-1. Emergency Alert with Live Location Sharing
-Instantly send emergency alerts to trusted contacts.
-Share real-time live location to ensure fast assistance.
-2. File Complaints
-Submit detailed complaints regarding harassment, abuse, or any safety-related incident.
-Attach evidence (photos) to the complaint.
-Track the status of complaints and receive updates.
+
+### 1. Emergency Alert with Live Location Sharing
+- Instantly send emergency alerts to trusted contacts.
+- Share real-time live location to ensure fast assistance.
+
+### 2. File Complaints
+- Submit detailed complaints regarding harassment, abuse, or any safety-related incident.
+- Attach evidence (photos) to the complaint.
+- Track the status of complaints and receive updates.
 ![image](https://github.com/user-attachments/assets/3c350ae1-c42a-4d49-b7ec-ad1b0a306bb7)
 
 4. Admin Section
