@@ -18,27 +18,21 @@ const complaints = require('../models/complaints');
 
 router.use(cookieParser());
 
+// Admin home - displays all complaints
 router.get('/home', async (req, res) => {
-
-    var cook = req.cookies;
-    console.log('cook ', cook);
-    var isAdmin = cook.isAdmin;
+    const { isAdmin = false, adminId } = req.cookies;
+    
     if (isAdmin !== 'true') {
-        res.redirect('/');
+        return res.redirect('/');
     }
-    else {
-        var adminId = req.cookies.adminId;
-        try {
-            var admin = await admins.findById(adminId).exec();
-
-            var cssFiles = ['style.css.css', 'leftStage.css', 'centerStage.css', 'rightStage.css', 'homeAdmin.css'];
-            // try {
-            var complaintsList = await complaints.find({}).populate('authorId');
-            res.render('homeAdm.ejs', { admin, complaintsList, cssFiles });
-
-        } catch (error) {
-            console.log('error', error);
-        }
+    
+    try {
+        const admin = await admins.findById(adminId).exec();
+        const cssFiles = ['style.css.css', 'leftStage.css', 'centerStage.css', 'rightStage.css', 'homeAdmin.css'];
+        const complaintsList = await complaints.find({}).populate('authorId');
+        res.render('homeAdm.ejs', { admin, complaintsList, cssFiles });
+    } catch (error) {
+        console.log('error', error);
     }
 });
 
