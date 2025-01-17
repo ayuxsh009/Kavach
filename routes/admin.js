@@ -36,38 +36,25 @@ router.get('/home', async (req, res) => {
     }
 });
 
-
+// Admin profile page
 router.get('/profile', async (req, res) => {
-    var cook = req.cookies;
-    console.log('cook ' , cook);
-    console.log('req.cookies ' , cook.isAdmin);
-    var isA = cook.isAdmin;
-    if (isA !== 'true') {
-        res.redirect('/');
-
+    const { isAdmin = false, adminId } = req.cookies;
+    
+    if (isAdmin !== 'true') {
+        return res.redirect('/');
     }
-    else {
-        var adminId = req.cookies.adminId;
-        console.log('adminId ' , adminId);
-        try {
-            var admin = await admins.findById(adminId).exec();
-          console.log('admin == > ' , admin );
-            var cssFiles = ['style.css.css', 'leftStage.css', 'centerStage.css', 'rightStage.css', 'profileAdmin.css'];
-            try {
-                var complaintsList = await complaints.find({}).populate('authorId');
-                // let keys = [];
-                // let lPrice = "";
-                // let hPrice = "";
-                res.render('profileAdm.ejs', { admin, complaintsList, cssFiles });
-
-            }
-            catch (error) {
-                console.log('error', error);
-            }
-        }
-        catch (error) { console.log(error); }
+    
+    try {
+        const admin = await admins.findById(adminId).exec();
+        const cssFiles = ['style.css.css', 'leftStage.css', 'centerStage.css', 'rightStage.css', 'profileAdmin.css'];
+        const complaintsList = await complaints.find({}).populate('authorId');
+        res.render('profileAdm.ejs', { admin, complaintsList, cssFiles });
+    } catch (error) {
+        console.log('error', error);
     }
 });
+
+// View single complaint details
 router.get('/complaint/:cid', async (req, res) => {
     var { isAdmin = false } = req.cookies;
     if (isAdmin !== 'true') {
