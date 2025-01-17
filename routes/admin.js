@@ -56,27 +56,19 @@ router.get('/profile', async (req, res) => {
 
 // View single complaint details
 router.get('/complaint/:cid', async (req, res) => {
-    var { isAdmin = false } = req.cookies;
+    const { isAdmin = false, adminId } = req.cookies;
+    
     if (isAdmin !== 'true') {
-        res.redirect('/');
+        return res.redirect('/');
     }
-    else {
-        var adminId = req.cookies.adminId;
-        try {
-            var admin = await admins.findById(adminId).exec();
-
-            var cssFiles = ['style.css.css', 'leftStage.css', 'centerStage.css', 'rightStage.css', 'complaintAdmin.css'];
-            var qw = req.params;
-            try {
-                var complaint = await complaints.findById(qw.cid).exec();
-                console.log(complaint);
-                res.render('complaintAdm.ejs', { admin, complaint, cssFiles });
-            }
-            catch (error) {
-                console.log('error', error);
-            }
-        }
-        catch (error) { console.log(error); }
+    
+    try {
+        const admin = await admins.findById(adminId).exec();
+        const cssFiles = ['style.css.css', 'leftStage.css', 'centerStage.css', 'rightStage.css', 'complaintAdmin.css'];
+        const complaint = await complaints.findById(req.params.cid).exec();
+        res.render('complaintAdm.ejs', { admin, complaint, cssFiles });
+    } catch (error) {
+        console.log('error', error);
     }
 });
 
