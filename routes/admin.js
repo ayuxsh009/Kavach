@@ -72,43 +72,22 @@ router.get('/complaint/:cid', async (req, res) => {
     }
 });
 
-// status saved and updated
+// Update complaint status
 router.post('/changeStatus/:cid', async (req, res) => {
-    var { isAdmin = false } = req.cookies;
+    const { isAdmin = false } = req.cookies;
 
     if (isAdmin !== 'true') {
-        res.redirect('/');
+        return res.redirect('/');
     }
-    else {
-        var qw = req.params;
-        var adminId = req.cookies.adminId;
-        try {
-            var admin = await admins.findById(adminId).exec();
-            var complaint = await complaints.findById(qw.cid).exec();
-
-            complaint.status = req.body.status;
-            
-
-
-            try {
-                    await complaint.save()
-                    .then(complaint => {
-                        console.log(`${complaint} updated`);
-
-                        res.redirect(`/admin/complaint/`+ qw.cid);
-                    })
-                    .catch(err => {
-                        console.log(err);
-                    });;
-
-            }
-            catch (error) {
-                console.log(error);
-            }
-        }
-        catch (error) { console.log(error); }
+    
+    try {
+        const complaint = await complaints.findById(req.params.cid).exec();
+        complaint.status = req.body.status;
+        await complaint.save();
+        res.redirect(`/admin/complaint/${req.params.cid}`);
+    } catch (error) {
+        console.log('error updating status:', error);
     }
-
 });
 
 
