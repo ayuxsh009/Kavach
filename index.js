@@ -499,13 +499,18 @@ app.post('/posting', async (req, res) => {
     }
 });
 
+// Logout route - clears cookies and redirects
 app.get('/logout', (req, res) => {
-    res.cookie('isLogined', false);
+    res.clearCookie('isLogined');
+    res.clearCookie('userId');
+    res.clearCookie('adminId');
+    res.clearCookie('isAdmin');
     res.redirect('/');
 });
-// port is listening here
+
+// Start server
 app.listen(port, () => {
-    console.log(`listening on port ${port}`);
+    console.log(`Server running on port ${port}`);
 });
 
-module.exports = app
+module.exports = app;
